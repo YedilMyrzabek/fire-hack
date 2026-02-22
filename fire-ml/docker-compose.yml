@@ -1,0 +1,105 @@
+services:
+
+  # ── Redis ────────────────────────────────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: fire-redis
+
+    # ВАЖНО: не пробрасываем 6379 наружу, иначе будет конфликт порта на Windows
+    # ports:
+    #   - "6379:6379"
+
+    volumes:
+      - redis_data:/data
+
+    command: >
+      redis-server
+        --appendonly yes
+        --maxmemory 256mb
+        --maxmemory-policy allkeys-lru
+
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+    restart: unless-stopped
+
+
+  # ── AI Service ───────────────────────────────────────────────────────────────
+  ai-service:
+    build:
+      context: ./ai-service
+      dockerfile: Dockerfile
+
+    container_name: fire-ai-service
+
+    ports:
+      - "8000:8000"
+
+    # Все настройки можно переопределять через .env
+    env_file:
+      - .env
+
+    environment:
+      # Infrastructure
+      # ВАЖНО: внутри docker-сети redis доступен как redis:6379
+      REDIS_URL: redis://redis:6379/0
+      LOG_FILE: logs/app.log
+
+      # Model & concurrency
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o}
+      BATCH_CONCURRENCY: ${BATCH_CONCURRENCY:-10}
+      MAX_RETRIES: ${MAX_RETRIES:-3}
+      RETRY_MIN_WAIT: ${RETRY_MIN_WAIT:-1.0}
+      RETRY_MAX_WAIT: ${RETRY_MAX_WAIT:-10.0}
+
+      # Limits
+      MAX_DESCRIPTION_LENGTH: ${MAX_DESCRIPTION_LENGTH:-5000}
+      MAX_IMAGE_SIZE_BYTES: ${MAX_IMAGE_SIZE_BYTES:-15000000}
+      MAX_IMAGES_PER_TICKET: ${MAX_IMAGES_PER_TICKET:-5}
+
+      # OCR
+      OCR_LANGUAGES: ${OCR_LANGUAGES:-rus+kaz+eng}
+
+      # Rate limiting
+      RATE_LIMIT_REQUESTS: ${RATE_LIMIT_REQUESTS:-60}
+      RATE_LIMIT_WINDOW_SECONDS: ${RATE_LIMIT_WINDOW_SECONDS:-60}
+
+      # Logging
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+
+      # SMS (optional — leave empty to disable)
+      TWILIO_ACCOUNT_SID: ${TWILIO_ACCOUNT_SID:-}
+      TWILIO_AUTH_TOKEN: ${TWILIO_AUTH_TOKEN:-}
+      TWILIO_FROM_NUMBER: ${TWILIO_FROM_NUMBER:-}
+      SMS_PRIORITY_THRESHOLD: ${SMS_PRIORITY_THRESHOLD:-7}
+
+    volumes:
+      - ./ai-service/logs:/app/logs
+
+    depends_on:
+      redis:
+        condition: service_healthy
+
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      start_period: 20s
+      retries: 3
+
+    deploy:
+      resources:
+        limits:
+          memory: 1g
+          cpus: "1.0"
+        reservations:
+          memory: 256m
+
+    restart: unless-stopped
+
+
+volumes:
+  redis_data:

@@ -1,0 +1,9 @@
+{
+    "navMenu": {
+        "dashboard": "Dashboard",
+        "tickets": "Tickets",
+        "managers": "Managers",
+        "aiAssistant": "AI Assistant",
+        "map": "Map"
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "ticketDetails": {
+        "title": "Информация по обращению",
+        "clientDetails": "Данные клиента",
+        "gender": "Пол",
+        "birthDate": "Дата рождения",
+        "segment": "Сегмент",
+        "location": "Локация",
+        "country": "Страна",
+        "region": "Регион",
+        "city": "Город",
+        "street": "Улица",
+        "building": "Здание",
+        "category": "Категория",
+        "sentiment": "Тональность",
+        "priority": "Приоритет",
+        "language": "Язык",
+        "assignment": "Назначение",
+        "unassigned": "Не назначено",
+        "workload": "Загрузка",
+        "aiSummary": "Резюме и рекомендации ИИ",
+        "description": "Описание",
+        "attachments": "Вложения"
+    },
+    "ticketsList": {
+        "title": "Обзор Обращений",
+        "paginationMeta": "Страница {page} из {totalPages} · Всего {total}",
+        "paginationSimple": "Страница {page} из {totalPages}",
+        "loading": "Загрузка обращений...",
+        "error": "Ошибка загрузки обращений.",
+        "errorDesc": "Пожалуйста, проверьте подключение и попробуйте еще раз.",
+        "retry": "Повторить",
+        "filters": {
+            "status": "Статус",
+            "allStatuses": "Все статусы",
+            "pending": "В ожидании",
+            "processing": "В обработке",
+            "completed": "Завершено",
+            "failed": "Ошибка",
+            "type": "Тип (Категория)",
+            "allTypes": "Все типы",
+            "office": "Офис",
+            "allOffices": "Все офисы",
+            "segment": "Сегмент",
+            "allSegments": "Все сегменты",
+            "sentiment": "Тональность",
+            "allSentiments": "Все тональности",
+            "language": "Язык",
+            "allLanguages": "Все языки"
+        },
+        "table": {
+            "id": "ID",
+            "type": "Тип",
+            "sentiment": "Тональность",
+            "priority": "Приоритет",
+            "summary": "Резюме",
+            "assignedTo": "Назначен на",
+            "unassigned": "Не назначено"
+        }
+    }
+}

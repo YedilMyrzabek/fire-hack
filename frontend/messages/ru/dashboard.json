@@ -1,0 +1,53 @@
+{
+    "dashboard": {
+        "upload": "Загрузить",
+        "uploadMultiple": "Загрузить ({count})",
+        "uploading": "Загрузка...",
+        "uploadTitle": "Загрузка данных обращений",
+        "uploadDesc": "Выберите CSV файл и любые связанные изображения.",
+        "globalAnalytics": "Глобальная аналитика",
+        "awaitingData": "Ожидание данных",
+        "awaitingDataDesc": "Загрузите CSV файл для начала анализа в реальном времени.",
+        "loading": "Загрузка аналитики...",
+        "failedLoad": "Не удалось загрузить данные. Проверьте соединение!",
+        "stats": {
+            "total": "Всего тикетов",
+            "processed": "Обработано",
+            "failed": "Ошибки",
+            "avgTime": "Ср. время обработки"
+        },
+        "charts": {
+            "category": "Распределение по категориям",
+            "sentiment": "Анализ тональности",
+            "demographics": "Демография",
+            "language": "Язык",
+            "segment": "Сегмент",
+            "crossTab": "Кросс-таб аналитика",
+            "officeDistribution": "Обращения по офисам",
+            "regionDistribution": "Обращения по областям",
+            "cityDistribution": "Обращения по городам/аулам",
+            "managerDistribution": "Обращения по менеджерам",
+            "groupedBy": "Группировка: {fields}"
+        }
+    },
+    "processing": {
+        "title": "Прогресс обработки",
+        "completed": "Завершено",
+        "processing": "В процессе...",
+        "analyzed": "Проанализировано {processed} из {total}",
+        "success": "Успешно",
+        "failed": "Ошибок",
+        "queued": "В очереди",
+        "est": "Осталось: {time}",
+        "recentTitle": "Недавние результаты ИИ",
+        "table": {
+            "id": "ID",
+            "category": "Категория",
+            "manager": "Менеджер",
+            "office": "Офис",
+            "time": "Время",
+            "failed": "Ошибка анализа",
+            "awaiting": "Ожидание первых результатов..."
+        }
+    }
+}

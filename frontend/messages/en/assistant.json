@@ -1,0 +1,9 @@
+{
+    "assistant": {
+        "title": "AI Analytics Assistant",
+        "context": "The assistant has context on the <strong>{count}</strong> tickets you processed. Ask it anything about the distribution or metrics.",
+        "noData": "No data available for AI analysis.",
+        "noDataDesc": "Please upload a CSV file on the Dashboard first.",
+        "goDashboard": "Go to Dashboard"
+    }
+}

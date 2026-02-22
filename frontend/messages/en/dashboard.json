@@ -1,0 +1,53 @@
+{
+    "dashboard": {
+        "upload": "Upload",
+        "uploadMultiple": "Upload {count} File(s)",
+        "uploading": "Uploading...",
+        "uploadTitle": "Upload Tickets Data",
+        "uploadDesc": "Select your CSV file and any optional related image attachments.",
+        "globalAnalytics": "Global Analytics",
+        "awaitingData": "Awaiting Data Processing",
+        "awaitingDataDesc": "Upload a CSV file to begin live ticket analysis.",
+        "loading": "Loading Global Analytics...",
+        "failedLoad": "Failed to load analytics data. Ensure backend is running!",
+        "stats": {
+            "total": "Total Tickets",
+            "processed": "Processed",
+            "failed": "Failed",
+            "avgTime": "Avg Process Time"
+        },
+        "charts": {
+            "category": "Category Distribution",
+            "sentiment": "Sentiment Analysis",
+            "demographics": "Demographics",
+            "language": "Language",
+            "segment": "Segment",
+            "crossTab": "Cross-Tab Insights",
+            "officeDistribution": "Support by Office",
+            "regionDistribution": "Support by Region",
+            "cityDistribution": "Support by City/Village",
+            "managerDistribution": "Support by Manager",
+            "groupedBy": "Grouped by: {fields}"
+        }
+    },
+    "processing": {
+        "title": "Live Processing Status",
+        "completed": "Completed",
+        "processing": "Processing...",
+        "analyzed": "{processed} of {total} Tickets Analyzed",
+        "success": "Success",
+        "failed": "Failed",
+        "queued": "Queued",
+        "est": "Est: {time}",
+        "recentTitle": "Recent AI Analyses",
+        "table": {
+            "id": "ID",
+            "category": "Category",
+            "manager": "Manager",
+            "office": "Office",
+            "time": "Time",
+            "failed": "Analysis Failed",
+            "awaiting": "Awaiting first ticket resolution..."
+        }
+    }
+}

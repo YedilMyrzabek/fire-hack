@@ -1,0 +1,23 @@
+{
+    "managers": {
+        "title": "Manager Workloads",
+        "totalEmployees": "{count} Total Employees",
+        "loading": "Loading managers...",
+        "error": "Error loading managers.",
+        "errorDesc": "Please check your connection and try again.",
+        "retry": "Retry",
+        "filters": {
+            "office": "Office Selection",
+            "allOffices": "All Offices"
+        },
+        "table": {
+            "id": "ID",
+            "name": "Name",
+            "position": "Position",
+            "office": "Office",
+            "skills": "Skills",
+            "currentWorkload": "Current Workload",
+            "ticketsToday": "Tickets Today"
+        }
+    }
+}

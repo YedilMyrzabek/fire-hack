@@ -1,0 +1,61 @@
+{
+    "ticketDetails": {
+        "title": "Ticket Information",
+        "clientDetails": "Client Details",
+        "gender": "Gender",
+        "birthDate": "Birth Date",
+        "segment": "Segment",
+        "location": "Location",
+        "country": "Country",
+        "region": "Region",
+        "city": "City",
+        "street": "Street",
+        "building": "Building",
+        "category": "Category",
+        "sentiment": "Sentiment",
+        "priority": "Priority",
+        "language": "Language",
+        "assignment": "Assignment",
+        "unassigned": "Unassigned",
+        "workload": "Workload",
+        "aiSummary": "AI Summary And Recommendations",
+        "description": "Description",
+        "attachments": "Attachments"
+    },
+    "ticketsList": {
+        "title": "Tickets Overview",
+        "paginationMeta": "Page {page} of {totalPages} · {total} Total",
+        "paginationSimple": "Page {page} of {totalPages}",
+        "loading": "Loading tickets API...",
+        "error": "Error loading tickets.",
+        "errorDesc": "Please check your connection and try again.",
+        "retry": "Retry",
+        "filters": {
+            "status": "Status",
+            "allStatuses": "All Statuses",
+            "pending": "Pending",
+            "processing": "Processing",
+            "completed": "Completed",
+            "failed": "Failed",
+            "type": "Type (Category)",
+            "allTypes": "All Types",
+            "office": "Office",
+            "allOffices": "All Offices",
+            "segment": "Segment",
+            "allSegments": "All Segments",
+            "sentiment": "Sentiment",
+            "allSentiments": "All Sentiments",
+            "language": "Language",
+            "allLanguages": "All Languages"
+        },
+        "table": {
+            "id": "ID",
+            "type": "Type",
+            "sentiment": "Sentiment",
+            "priority": "Priority",
+            "summary": "Summary",
+            "assignedTo": "Assigned To",
+            "unassigned": "Unassigned"
+        }
+    }
+}

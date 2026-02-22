@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(cd:*)",
+      "Bash(cd /c/Users/yedil/HackData/backend/FIRE && dotnet build 2>&1)"
+    ]
+  }
+}
